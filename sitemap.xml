@@ -1,15 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://burakdemircan.com/</loc>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://burakdemircan.com/img/g01-1037b2e39e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g02-63cca499de.png</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g03-dc2a06562d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g04-2007ab936a.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g05-3638339ea7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g06-5e9edb956f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g07-be5c15583a.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g08-076ea48c7c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g09-64d8a6ef89.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g10-32cd32a994.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g11-abef02084e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g12-9e4fe0f95c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g13-bfb445df03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g14-a023b26c45.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g15-cad6faf9b4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g16-3f3c47453d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g17-9c22fae9c9.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g18-7d98729b2e.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g19-f94ffa8b96.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g20-450d972c52.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g21-acb799d576.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g22-c2cb414d7f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g23-b6121d93ac.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g24-6941f695b4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g25-fae8f63152.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g26-00a593e654.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g27-c30343e323.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g28-afb08d40fe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g29-8c17460506.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g30-504535b28c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g31-d4a855baa5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g32-a479749f77.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g33-71d3b41a70.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g34-34f42f93ab.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g35-cf7235109d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g36-f9773c9c99.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g37-f72f327cae.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g38-516a15434a.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g39-e416600ffc.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g40-5f74d5af2c.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g41-c05a0534c9.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g42-7a022cdba5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g43-93c99fd477.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g44-13509043b5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g45-e7a682514d.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g46-8233de6dd1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g47-9d0d7c4e92.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g48-9ab7571630.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g49-bdd1fd2047.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g50-4c1cc7d8e2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g51-25bad609de.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g52-e7c912b52f.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g53-1d992b2855.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g54-79da229d98.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g55-b68e348a2b.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g56-a7f7b6a331.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g57-01350243e7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g58-17e736d7c4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g59-f19b51f1ec.png</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g60-167fec0bea.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g61-38faf14a1a.png</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g62-c7689308a0.jpg</image:loc></image:image>
+    <image:image><image:loc>https://burakdemircan.com/img/g63-e80ae3eec9.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://burakdemircan.com/santiye-defteri.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://burakdemircan.com/belgeler/Saha-Kontrol-Listesi.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://burakdemircan.com/belgeler/Evrak-Kontrol-Listesi.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://burakdemircan.com/belgeler/KKD-Tespit-ve-Ihtar-Tutanagi.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://burakdemircan.com/belgeler/Santiye-Defteri-365-Gun-Sablon.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://burakdemircan.com/belgeler/ISG-Evrak-Seti-Tek-Kisi.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://burakdemircan.com/belgeler/Imalat-Sorumlulugu-ve-Bildirim-Taahhudu.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://burakdemircan.com/belgeler/Duvar-Kapi-Pencere-Metraji.xlsx</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>

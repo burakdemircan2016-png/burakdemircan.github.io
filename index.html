@@ -39,7 +39,8 @@
         { "@type": "ListItem", "position": 4, "item": { "@type": "DigitalDocument", "name": "Şantiye Dosyası Evrak Kontrol Listesi", "url": "https://burakdemircan.com/belgeler/Evrak-Kontrol-Listesi.pdf", "encodingFormat": "application/pdf", "inLanguage": "tr", "author": { "@id": "https://burakdemircan.com/#burak" } } },
         { "@type": "ListItem", "position": 5, "item": { "@type": "DigitalDocument", "name": "KKD Tespit ve İhtar Tutanağı", "url": "https://burakdemircan.com/belgeler/KKD-Tespit-ve-Ihtar-Tutanagi.pdf", "encodingFormat": "application/pdf", "inLanguage": "tr", "author": { "@id": "https://burakdemircan.com/#burak" } } },
         { "@type": "ListItem", "position": 6, "item": { "@type": "DigitalDocument", "name": "İmalat Sorumluluğu ve Bildirim Taahhüdü", "url": "https://burakdemircan.com/belgeler/Imalat-Sorumlulugu-ve-Bildirim-Taahhudu.pdf", "encodingFormat": "application/pdf", "inLanguage": "tr", "author": { "@id": "https://burakdemircan.com/#burak" } } },
-        { "@type": "ListItem", "position": 7, "item": { "@type": "DigitalDocument", "name": "Duvar, Kapı, Pencere Metraj Cetveli", "url": "https://burakdemircan.com/belgeler/Duvar-Kapi-Pencere-Metraji.xlsx", "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "inLanguage": "tr", "author": { "@id": "https://burakdemircan.com/#burak" } } }
+        { "@type": "ListItem", "position": 7, "item": { "@type": "DigitalDocument", "name": "Duvar, Kapı, Pencere Metraj Cetveli", "url": "https://burakdemircan.com/belgeler/Duvar-Kapi-Pencere-Metraji.xlsx", "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "inLanguage": "tr", "author": { "@id": "https://burakdemircan.com/#burak" } } },
+        { "@type": "ListItem", "position": 8, "item": { "@type": "DigitalDocument", "name": "Şantiye Şefliği ve İnşaat Mühendisliği Hizmet Sözleşmesi", "url": "https://burakdemircan.com/belgeler/Santiye-Sefligi-Hizmet-Sozlesmesi.pdf", "encodingFormat": "application/pdf", "encoding": { "@type": "MediaObject", "contentUrl": "https://burakdemircan.com/belgeler/Santiye-Sefligi-Hizmet-Sozlesmesi.docx", "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document" }, "inLanguage": "tr", "author": { "@id": "https://burakdemircan.com/#burak" } } }
       ]
     }
   ]
@@ -438,6 +439,8 @@
   .res-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.8; }
   .res-btn-primary { background: #1a1a1a; color: #ffffff; font-weight: 500; }
   .res-btn-primary:hover { background: var(--accent); color: #141414; transform: translateY(-2px); }
+  .res-btn-outline { background: transparent; color: #1a1a1a; border-color: rgba(26,26,26,0.35); font-weight: 500; }
+  .res-btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 
   .res-note {
     display: flex; flex-direction: column; justify-content: center;
@@ -1158,6 +1161,8 @@
   html[data-theme="dark"] .res-doc:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.55); }
   html[data-theme="dark"] .res-btn-primary { background: #ececec; color: #111111; }
   html[data-theme="dark"] .res-btn-primary:hover { background: var(--accent); color: #141414; }
+  html[data-theme="dark"] .res-btn-outline { color: #ececec; border-color: rgba(236,236,236,0.35); }
+  html[data-theme="dark"] .res-btn-outline:hover { border-color: var(--accent); color: var(--accent); }
   html[data-theme="dark"] .res-note { background: #1c1c1c; }
   html[data-theme="dark"] .contact-item { background: #1c1c1c; }
   html[data-theme="dark"] .contact-personal { border: 1px solid rgba(255,255,255,0.06); }
@@ -1317,7 +1322,7 @@
       <div class="about-body reveal">
         <p>Atatürk Üniversitesi'nde İnşaat Mühendisliği okudum, aynı üniversitede İşletme lisansımı da tamamladım. Okul yıllarında Karayolları Genel Müdürlüğü'nde, Olgun Gür A.Ş.'de ve Yakutiye Yapı Denetim'de staj yaptım.</p>
         <p>Mesleğe Mavi Beyaz Yapı Denetim'de Yardımcı Kontrol Elemanı olarak başladım. Belediye hakedişlerini hazırladım, inşaatların ilerleme seviyelerini takip ettim ve şantiyelerdeki imalatların statik projeye uygunluğunu denetledim. Denetim tarafında geçirdiğim süre, bir imalatın nerede aksayabileceğini önceden görmeyi bana öğretti. Haziran 2026'dan bu yana Aydın Grup İnşaat'ta şantiye şefi olarak çalışıyorum.</p>
-        <p>Şu sıralar statik proje ve betonarme tarafında kendimi geliştirmeye çalışıyorum, bunun için İdeCAD öğreniyorum. Bir de web tasarımına merakım var.</p>
+        <p>Şu sıralar statik proje ve betonarme tarafında kendimi geliştirmeye çalışıyorum, bunun için İdeCAD öğreniyorum.</p>
 
       </div>
     </div>
@@ -1790,23 +1795,53 @@
           </a>
         </div>
       </div>
+      <div class="res-doc res-doc-wide reveal">
+        <div class="res-doc-body">
+          <div class="res-doc-top">
+            <div class="res-doc-icon">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="12" x2="16" y2="12"/><path d="M8 17c1.2-1.4 2.2-1.4 3 0s1.8 1.4 3 0"/></svg>
+            </div>
+            <div class="res-doc-head">
+              <div class="res-doc-title">Şantiye Şefliği ve İnşaat Mühendisliği <em style="white-space:nowrap">Hizmet Sözleşmesi</em></div>
+            </div>
+          </div>
+          <p class="res-doc-desc">
+            TMMOB'un ücretli çalışan inşaat mühendisi, yapım ve yıkım şantiye şefliği sözleşmelerini referans alarak hazırladığım hizmet sözleşmesi. Kendi bilgilerinizle doldurup kullanabilirsiniz; her sayfanın altında imza kutusu var.
+          </p>
+        </div>
+        <div class="res-actions">
+          <a class="res-btn res-btn-primary" href="belgeler/Santiye-Sefligi-Hizmet-Sozlesmesi.docx" download>
+            <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Word'ü İndir
+          </a>
+          <a class="res-btn res-btn-outline" href="belgeler/Santiye-Sefligi-Hizmet-Sozlesmesi.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            PDF'i Aç
+          </a>
+        </div>
+      </div>
       <div class="res-note reveal">
         <div class="res-note-head">
           <svg viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-          <h3>Kullanım Uyarısı</h3>
+          <h3>Kullanmadan Önce</h3>
         </div>
         <p>
-          Bu belge <strong>genel bir saha referansıdır</strong>.
-          Her projenin kendi zemin etüdü, statik projesi, ruhsat koşulları ve şartnameleri farklılık gösterir.
+          Buradaki belgeleri önce kendi işim için hazırladım, başkalarının da işine yarayabilir diye paylaşıyorum.
+          Hepsi <strong>genel birer şablon ve referanstır</strong>. Her projenin zemini, statik projesi, ruhsat koşulları
+          ve şartnameleri farklı olduğu için belgeleri olduğu gibi değil, kendi işinize uyarlayarak kullanın.
         </p>
         <p>
-          Bu nedenle listedeki maddeleri <strong>kendi projenizin onaylı belgeleriyle mutlaka teyit ediniz</strong>;
-          yalnızca bu dökümana güvenerek imalat yapmayınız. Nihai sorumluluk her zaman sahadaki teknik ekibe ve
-          ilgili müelliflere aittir.
+          Listelerdeki maddeleri <strong>projenizin onaylı belgeleriyle mutlaka karşılaştırın</strong>; yalnızca bu
+          belgelere bakarak imalat yapmayın. Sahada son söz her zaman teknik ekibe ve projenin müelliflerine aittir.
         </p>
         <p>
-          Belgede eksik veya hatalı gördüğünüz bir nokta olursa memnuniyetle okurum —
-          <a href="#contact">iletişim bölümünden</a> bana ulaşabilirsiniz.
+          Hizmet sözleşmesini TMMOB'un sözleşmelerini referans alarak hazırladım; ancak
+          <strong>hukuki danışmanlığın yerini tutmaz</strong>. İmzalamadan önce güncel mevzuatı kontrol etmenizi ve
+          bir avukata göstermenizi öneririm.
+        </p>
+        <p>
+          Eksik ya da hatalı gördüğünüz bir yer olursa <a href="#contact">iletişim bölümünden</a> yazmanız yeterli;
+          okur, gerekirse düzeltirim.
         </p>
       </div>
     </div>
@@ -1820,7 +1855,7 @@
     <h2 class="section-title" style="color:#1a1a1a;">İletişim <em style="color:var(--accent);">Bilgileri</em></h2>
     <div class="contact-grid">
       <div class="contact-intro">
-        <p style="color:#555;margin-bottom:0.8rem;">Merhaba, ben Burak. Erzurum'da inşaat mühendisi olarak çalışıyor, boş zamanlarımda web tasarımıyla ilgileniyorum. Bu site, kariyerimi ve geçmişimi paylaşmak amacıyla hazırladığım kişisel portfolyo sayfamdır.</p>
+        <p style="color:#555;margin-bottom:0.8rem;">Merhaba, ben Burak. Erzurum'da inşaat mühendisi olarak çalışıyorum, boş zamanlarımda da yapay zekâ destekli web ve oyun tasarımıyla ilgileniyorum. Bu site, kariyerimi ve geçmişimi paylaşmak amacıyla hazırladığım kişisel portfolyo sayfamdır.</p>
         <p style="color:#555;margin-bottom:1.5rem;">Benimle iletişime geçmek için formu <strong style="color:#1a1a1a;">gerçek bilgilerinizle</strong> eksiksiz doldurunuz. Tüm alanlar zorunludur.</p>
 
         <div class="cf-form reveal">

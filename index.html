@@ -750,6 +750,15 @@
   .cf-note {
     font-size: 0.68rem; color: #aaa; margin-top: 0.5rem; letter-spacing: 0.02em;
   }
+  .cf-mailbox { display:flex; align-items:center; gap:0.8rem; flex-wrap:wrap; background:#ffffff; border:1px solid #e0e0e0; border-left:3px solid var(--accent); border-radius:10px; padding:0.9rem 1.1rem; margin-bottom:1.5rem; }
+  .cf-mailbox-label { font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:#888; width:100%; }
+  .cf-mailbox a { font-size:0.98rem; font-weight:600; color:#1a1a1a; text-decoration:none; word-break:break-all; }
+  .cf-mailbox a:hover { color:var(--accent); }
+  .cf-mini-btn { font:inherit; font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; padding:0.45rem 0.8rem; border:1px solid #cfcfcf; background:transparent; color:#1a1a1a; border-radius:6px; cursor:pointer; transition:border-color 0.2s, color 0.2s; }
+  .cf-mini-btn:hover { border-color:var(--accent); color:var(--accent); }
+  .cf-send-choices { display:none; margin-top:1rem; padding:1.1rem; background:#ffffff; border:1px solid #e0e0e0; border-radius:10px; }
+  .cf-send-choices p { font-size:0.85rem; color:#555; margin:0 0 0.8rem; }
+  .cf-send-row { display:flex; flex-wrap:wrap; gap:0.6rem; }
   .cf-success {
     display: none; background: #f0f9f0; border: 1px solid #a8d8a8;
     border-radius: 8px; padding: 0.9rem 1.1rem;
@@ -1180,9 +1189,28 @@
   html[data-theme="dark"] .cf-btn { background: #ececec; color: #111111; }
   html[data-theme="dark"] .cf-btn:hover { background: #ffffff; }
   html[data-theme="dark"] .cf-note { color: #777777; }
+  html[data-theme="dark"] .cf-mailbox, html[data-theme="dark"] .cf-send-choices { background:#1c1c1c; border-color:#333333; }
+  html[data-theme="dark"] .cf-mailbox a, html[data-theme="dark"] .cf-mini-btn { color:#ececec; }
+  html[data-theme="dark"] .cf-mini-btn { border-color:#444444; }
+  html[data-theme="dark"] .cf-send-choices p { color:#aaaaaa; }
   html[data-theme="dark"] .cf-error { color: #ef7b7b; }
   html[data-theme="dark"] .cf-success { background: rgba(70,196,106,0.1); border-color: rgba(70,196,106,0.35); color: #86d9a0; }
   html[data-theme="dark"] .li-card { background: #1c1c1c !important; border-color: #333333 !important; }
+  .mail-card { margin-top:1rem; display:flex; align-items:center; gap:1.2rem; padding:1.3rem 1.6rem; background:#ffffff; border:1px solid #e0e0e0; border-radius:12px; cursor:pointer; transition:transform 0.25s ease, box-shadow 0.25s ease; }
+  .mail-card:hover { transform:translateY(-3px); box-shadow:0 8px 28px rgba(234,67,53,0.15); }
+  .mail-card:focus-visible { outline:2px solid #ea4335; outline-offset:3px; }
+  .mail-card-icon { width:46px; height:46px; min-width:46px; background:#ea4335; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .mail-card-body { flex:1; min-width:0; }
+  .mail-card-label { font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:#999; margin-bottom:0.2rem; }
+  .mail-card-addr { font-size:0.95rem; font-weight:600; color:#1a1a1a; overflow-wrap:anywhere; }
+  .mail-card-cta { font-size:0.75rem; color:#ea4335; margin-top:0.1rem; }
+  .mail-card-copy { font:inherit; font-size:0.68rem; letter-spacing:0.08em; text-transform:uppercase; padding:0.5rem 0.8rem; border:1px solid #d6d6d6; background:transparent; color:#1a1a1a; border-radius:8px; cursor:pointer; flex-shrink:0; transition:border-color 0.2s, color 0.2s; }
+  .mail-card-copy:hover { border-color:#ea4335; color:#ea4335; }
+  html[data-theme="dark"] .mail-card { background:#1c1c1c; border-color:#333333; }
+  html[data-theme="dark"] .mail-card-label { color:#8a8a8a; }
+  html[data-theme="dark"] .mail-card-addr { color:#f0f0f0; }
+  html[data-theme="dark"] .mail-card-cta { color:#ff7b70; }
+  html[data-theme="dark"] .mail-card-copy { color:#ececec; border-color:#444444; }
   html[data-theme="dark"] .li-card > div:last-child > div:nth-child(1) { color: #8a8a8a !important; }
   html[data-theme="dark"] .li-card > div:last-child > div:nth-child(2) { color: #f0f0f0 !important; }
   html[data-theme="dark"] .li-card > div:last-child > div:nth-child(3) { color: #5aa9ee !important; }
@@ -1323,6 +1351,7 @@
         <p>Atatürk Üniversitesi'nde İnşaat Mühendisliği okudum, aynı üniversitede İşletme lisansımı da tamamladım. Okul yıllarında Karayolları Genel Müdürlüğü'nde, Olgun Gür A.Ş.'de ve Yakutiye Yapı Denetim'de staj yaptım.</p>
         <p>Mesleğe Mavi Beyaz Yapı Denetim'de Yardımcı Kontrol Elemanı olarak başladım. Belediye hakedişlerini hazırladım, inşaatların ilerleme seviyelerini takip ettim ve şantiyelerdeki imalatların statik projeye uygunluğunu denetledim. Denetim tarafında geçirdiğim süre, bir imalatın nerede aksayabileceğini önceden görmeyi bana öğretti. Haziran 2026'dan bu yana Aydın Grup İnşaat'ta şantiye şefi olarak çalışıyorum.</p>
         <p>Şu sıralar statik proje ve betonarme tarafında kendimi geliştirmeye çalışıyorum, bunun için İdeCAD öğreniyorum.</p>
+        <p>Ayrıca boş zamanlarımda yapay zekâ araçlarını kullanarak web siteleri ve oyunlar tasarlıyorum.</p>
 
       </div>
     </div>
@@ -1856,7 +1885,7 @@
     <div class="contact-grid">
       <div class="contact-intro">
         <p style="color:#555;margin-bottom:0.8rem;">Merhaba, ben Burak. Erzurum'da inşaat mühendisi olarak çalışıyorum, boş zamanlarımda da yapay zekâ destekli web ve oyun tasarımıyla ilgileniyorum. Bu site, kariyerimi ve geçmişimi paylaşmak amacıyla hazırladığım kişisel portfolyo sayfamdır.</p>
-        <p style="color:#555;margin-bottom:1.5rem;">Benimle iletişime geçmek için formu <strong style="color:#1a1a1a;">gerçek bilgilerinizle</strong> eksiksiz doldurunuz. Tüm alanlar zorunludur.</p>
+        <p style="color:#555;margin-bottom:1.5rem;">Bana <a href="#" class="_mailto" rel="nofollow noopener" style="color:var(--accent);font-weight:600;text-decoration:none;">burakdemircan320 [at] gmail [dot] com</a> adresinden doğrudan ulaşabilirsiniz. Formu kullanacaksanız <strong style="color:#1a1a1a;">gerçek bilgilerinizle</strong> eksiksiz doldurunuz, tüm alanlar zorunludur.</p>
 
         <div class="cf-form reveal">
           <div class="cf-row">
@@ -1891,9 +1920,18 @@
           </div>
           <div>
             <button class="cf-btn" type="button" onclick="submitContactForm()">Gönder →</button>
-            <p class="cf-note">Gönder butonuna tıklandığında e-posta uygulamanız açılacaktır.</p>
+            <p class="cf-note">Telefonda e-posta uygulamanız açılır, bilgisayarda Gmail, Outlook ya da e-posta programınızı seçebilirsiniz.</p>
           </div>
-          <div class="cf-success" id="cf-success">✓ E-posta uygulamanız açıldı. Mesajınızı göndermeyi unutmayınız.</div>
+          <div class="cf-send-choices" id="cf-send-choices">
+            <p>Mesajınız hazır. Nasıl göndermek istersiniz?</p>
+            <div class="cf-send-row">
+              <button class="cf-mini-btn" type="button" onclick="cfSendVia('gmail')">Gmail ile gönder</button>
+              <button class="cf-mini-btn" type="button" onclick="cfSendVia('outlook')">Outlook ile gönder</button>
+              <button class="cf-mini-btn" type="button" onclick="cfSendVia('app')">E-posta programı</button>
+              <button class="cf-mini-btn" type="button" onclick="cfSendVia('copy', this)">Mesajı kopyala</button>
+            </div>
+          </div>
+          <div class="cf-success" id="cf-success">✓ Mesajınız hazırlandı. Açılan pencerede göndermeyi unutmayınız.</div>
         </div>
       </div>
       <div>
@@ -1939,6 +1977,17 @@
             <div style="font-size:0.75rem;color:#0a66c2;margin-top:0.1rem;">Profilimi Görüntüle →</div>
           </div>
         </a>
+        <div class="mail-card" role="link" tabindex="0" onclick="cfOpenMail(event)" onkeydown="if(event.key==='Enter'){cfOpenMail(event)}">
+          <div class="mail-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </div>
+          <div class="mail-card-body">
+            <div class="mail-card-label">E-posta</div>
+            <div class="mail-card-addr" id="mail-card-addr">burakdemircan320 [at] gmail [dot] com</div>
+            <div class="mail-card-cta">Mail Gönder →</div>
+          </div>
+          <button class="mail-card-copy" type="button" onclick="event.stopPropagation();cfCopy(_mailAddr(), this)">Kopyala</button>
+        </div>
         <div class="contact-sign reveal"><img loading="lazy" src="img/g63-e80ae3eec9.webp" alt="Burak Demircan imzası" draggable="false"></div>
       </div>
     </div>
@@ -2274,15 +2323,56 @@
 
     if (!ok) return;
 
-    var subject = encodeURIComponent('İletişim Formu – '+isim+' '+soyisim);
-    var body    = encodeURIComponent(
-      'İsim Soyisim: '+isim+' '+soyisim+'\n'+
-      'Telefon: +90 '+tel+'\n'+
-      'E-posta: '+eposta+'\n\n'+
-      'Mesaj:\n'+mesaj
-    );
-    window.location.href = 'mailto:'+_mailAddr()+'?subject='+subject+'&body='+body;
+    _cfMsg = {
+      subject: 'İletişim Formu – '+isim+' '+soyisim,
+      body: 'İsim Soyisim: '+isim+' '+soyisim+'\n'+
+            'Telefon: +90 '+tel+'\n'+
+            'E-posta: '+eposta+'\n\n'+
+            'Mesaj:\n'+mesaj
+    };
 
+    if (_cfIsMobile()) { cfSendVia('app'); return; }
+    var box = document.getElementById('cf-send-choices');
+    if (box) { box.style.display = 'block'; box.scrollIntoView({behavior:'smooth', block:'nearest'}); }
+  }
+
+  var _cfMsg = null;
+  (function(){ var a = document.getElementById('mail-card-addr'); if (a) a.textContent = _mailAddr(); })();
+  function cfOpenMail(e) {
+    var to = _mailAddr();
+    if (_cfIsMobile()) { window.location.href = 'mailto:' + to; return; }
+    var w = window.open('https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to), '_blank'); if (w) { try { w.opener = null; } catch (x) {} }
+    if (!w) window.location.href = 'mailto:' + to;
+  }
+  function _cfIsMobile() {
+    var ua = navigator.userAgent || '';
+    if (/Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return true;
+    return navigator.maxTouchPoints > 1 && /Macintosh/.test(ua); // iPadOS
+  }
+  function cfCopy(text, btn) {
+    function done() { if (btn) { var t = btn.textContent; btn.textContent = 'Kopyalandı ✓'; setTimeout(function(){ btn.textContent = t; }, 1800); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ _cfCopyOld(text); done(); });
+    } else { _cfCopyOld(text); done(); }
+  }
+  function _cfCopyOld(text) {
+    var ta = document.createElement('textarea'); ta.value = text;
+    ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta);
+    ta.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta);
+  }
+  function cfSendVia(kind, btn) {
+    if (!_cfMsg) return;
+    var to = _mailAddr(), su = encodeURIComponent(_cfMsg.subject), bd = encodeURIComponent(_cfMsg.body);
+    if (kind === 'gmail') {
+      window.open('https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+'&su='+su+'&body='+bd, '_blank', 'noopener');
+    } else if (kind === 'outlook') {
+      window.open('https://outlook.live.com/mail/0/deeplink/compose?to='+encodeURIComponent(to)+'&subject='+su+'&body='+bd, '_blank', 'noopener');
+    } else if (kind === 'copy') {
+      cfCopy('Kime: '+to+'\nKonu: '+_cfMsg.subject+'\n\n'+_cfMsg.body, btn);
+      return;
+    } else {
+      window.location.href = 'mailto:'+to+'?subject='+su+'&body='+bd;
+    }
     var success = document.getElementById('cf-success');
     if (success) success.style.display = 'block';
   }
